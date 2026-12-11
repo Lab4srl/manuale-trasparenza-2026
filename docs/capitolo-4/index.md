@@ -1,6 +1,6 @@
 # Indice del capitolo
 
-- **4. Tabelle, schemi e indicazioni operative per assolvere correttamente agli obblighi di pubblicazione oggetto di attestazione per l’anno 2025**
+- **4. Tabelle, schemi e indicazioni operative per assolvere correttamente agli obblighi di pubblicazione oggetto di attestazione per l’anno 2026**
     - [4.1 Disposizioni generali (art. 12)](4-1-atti-generali.md)
     - [4.2 Organizzazione (art. 13 e art. 14)](4-2-organizzazione.md)
     - [4.3 Consulenti e collaboratori (art. 15)](4-3-consulenti-collaboratori.md)

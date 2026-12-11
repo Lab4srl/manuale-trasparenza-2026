@@ -44,7 +44,7 @@ Ai sensi dei commi da 125 a 129 della Legge n. 124/2017, i soggetti che ricevono
 
 Le **modalità e scadenze** di adempimento si differenziano a seconda della natura del soggetto:
 
-1. **associazioni, fondazioni e Onlus**: pubblicazione sul proprio sito internet entro il 28 febbraio di ogni anno, con riferimento agli importi percepiti nell'anno precedente
+1. **associazioni, fondazioni e Onlus**: pubblicazione sul proprio sito internet entro il **30 giugno** di ogni anno, con riferimento agli importi percepiti nell'anno precedente (art. 1, comma 125, della Legge n. 124/2017, nel testo vigente)
 2. **imprese**: pubblicazione nella propria nota integrativa al bilancio ordinario e, ove esistente, al consolidato
 3. **cooperative sociali** che svolgano attività a favore degli stranieri di cui al D.lgs. n. 286/1998: pubblicazione trimestrale nei propri siti internet o portali digitali dell'elenco dei soggetti a cui sono versate somme per attività di integrazione, assistenza e protezione sociale
 

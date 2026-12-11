@@ -181,7 +181,7 @@ I riferimenti/contatti sono da intendersi riferiti alla segreteria o all'ufficio
 * per i soggetti cessati, decorso il periodo ordinario di pubblicazione, i dati e i documenti non restano online ma sono conoscibili mediante eventuale istanza di accesso civico generalizzato, nei limiti previsti dalla normativa
 * Il titolare di incarico politico che cessa nel primo semestre dell’anno non è tenuto a presentare la dichiarazione dei redditi relativa all’anno d’imposta in cui è cessato; se cessa nel secondo semestre, è invece tenuto a presentarla.
 * Le FAQ ANAC sull'[art. 14](https://www.anticorruzione.it/-/titolari-di-incarichi-politici-art.-14-co.-1-d.lgs-33/2013-){:target="_blank"} chiariscono che i dati devono essere pubblicati nella sottosezione "**Organizzazione**" - "**Titolari di incarichi politici, di amministrazione, di direzione o di governo**".
-* Qualora non siano state irrogate sanzioni nei confronti dei titolari di incarichi politici deve essere pubblicata un'apposita attestazione nella sezione "Nell'anno XXXX non sono state irrogate sanzioni nei confronti dei propri titolari di incarichi politici ai sensi dell'art. 47, commi 1, per violazione degli obblighi di trasparenza di cui all'art. 14, commi 1".
+* Qualora non siano state irrogate sanzioni nei confronti dei titolari di incarichi politici deve essere pubblicata un'apposita attestazione nella sezione "Nell'anno XXXX non sono state irrogate sanzioni nei confronti dei propri titolari di incarichi politici ai sensi dell'art. 47, comma 1, per violazione degli obblighi di trasparenza di cui all'art. 14, comma 1".
 
 ---
 
